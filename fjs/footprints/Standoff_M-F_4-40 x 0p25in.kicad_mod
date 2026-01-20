@@ -1,0 +1,113 @@
+(footprint "Standoff_M-F_4-40 x 0p25in"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ea5f93ea-41df-4153-9bda-359459c72666")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Standoff_M-F_4-40 x 0p25in"
+		(at 0 3.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0a046761-2c30-4c25-be4a-eae403812b0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "74a28a60-16bf-4678-b434-43e73c3eef33")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "361c4c05-0183-498e-95dd-af64a4aaaec4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19ed7ea8-ee1a-4d8b-ae09-e1709b37ae4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 3.048 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "1501a693-97a0-4637-9d14-cd888425d8f0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9fc56dff-05fa-4408-be15-44a252e68a58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 5.715 5.715)
+		(drill 2.9464)
+		(layers "F&B.Cu" "*.Mask")
+		(zone_connect 2)
+		(uuid "24665c93-53ce-49dd-a297-d14fa48259c9")
+	)
+	(model "${FJS_LIB}/step/Standoff_M-F_4-40 x 0p25in.step"
+		(offset
+			(xyz 0 0 -4.699)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

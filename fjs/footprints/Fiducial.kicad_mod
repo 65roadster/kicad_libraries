@@ -1,0 +1,21 @@
+(footprint "Fiducial" (version 20221018) (generator pcbnew)
+  (layer "F.Cu")
+  (attr smd)
+  (fp_text reference "REF**" (at 0 -2.54 unlocked) (layer "F.SilkS") hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp 4a098b79-67c1-46a0-a27e-9ce35cff6dd2)
+  )
+  (fp_text value "Fiducial" (at 0 1 unlocked) (layer "F.Fab") hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp a68ad575-eda4-4c60-b5fe-d6e3130cccee)
+  )
+  (fp_text user "${REFERENCE}" (at 0 2.5 unlocked) (layer "F.Fab") hide
+      (effects (font (size 1 1) (thickness 0.15)))
+    (tstamp e239d335-8589-4c59-a8b5-89480e454a30)
+  )
+  (fp_circle (center 0 0) (end 1 0)
+    (stroke (width 0) (type solid)) (fill solid) (layer "F.Mask") (tstamp 2fff84a5-8344-4102-97b4-745b7fa3a620))
+  (fp_circle (center 0 0) (end 1.1 0)
+    (stroke (width 0.05) (type default)) (fill none) (layer "F.CrtYd") (tstamp ff8db717-8564-49af-a7fa-8d32f3cfd188))
+  (pad "" smd circle (at 0 0) (size 1 1) (property pad_prop_fiducial_glob) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp d382c7b3-151f-47ae-9357-a18e719835e1))
+)

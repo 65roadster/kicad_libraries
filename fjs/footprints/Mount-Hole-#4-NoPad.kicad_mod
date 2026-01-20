@@ -1,0 +1,117 @@
+(footprint "Mount-Hole-#4-NoPad"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "H3"
+		(at 4.445 0 0)
+		(layer "F.SilkS")
+		(uuid "3476eae4-0618-4fb4-b3e5-2231c015949d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_Pad"
+		(at -2.159 -4.064 0)
+		(layer "F.Fab")
+		(uuid "4ca53a07-4e55-4b4c-b28b-fdab9de5f14a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Mount-Hole-#4-NoPad"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc8a547e-f044-4e22-bada-b5bcfde277df")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e490de9-0b0c-4490-9f8c-8fc76347b9d3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "207efe01-926a-46cd-868e-8f661538fd47")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 1.5 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "18628e32-5887-479f-bbf6-4ce6831e67e5")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.921 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "3e723c70-8c0c-4604-8e52-dc81be0c2633")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.4732 0)
+		(stroke
+			(width 0.0381)
+			(type solid)
+		)
+		(fill none)
+		(layer "User.1")
+		(uuid "abfee740-f207-4c25-bd3f-9962bd337f63")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 2.9464 2.9464)
+		(drill 2.9464)
+		(layers "F&B.Cu" "*.Mask")
+		(zone_connect 2)
+		(uuid "7c10358f-cc3a-49d5-a691-edc05800a8d4")
+	)
+	(model "${KIPRJMOD}/libraries/Screw-4-40-0p125.stp"
+		(offset
+			(xyz 0 0 -3.25)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

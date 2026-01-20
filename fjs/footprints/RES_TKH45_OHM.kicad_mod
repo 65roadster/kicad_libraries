@@ -1,0 +1,345 @@
+(footprint "RES_TKH45_OHM"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(tags "TKH45P5R00FE-TR ")
+	(property "Reference" "R1"
+		(at 0.0156 -5.9182 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f378c95f-728e-4b46-a322-e90f9615efa1")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R_EPAD"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a2ad62ec-7bdf-43b5-8e66-ccd0a72ea828")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "FJS:RES_TKH45_OHM"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b0ac7a6-95fd-4a8c-9aff-e6b5252ccbb8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "082695b7-de8a-4342-8d5b-f311b53e23b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Resistor, US symbol"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63712a9b-d9c8-4851-af78-41e159f964a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -6.223 -4.3815)
+		(end -6.223 -3.34264)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b19eabe7-7699-41ce-ab48-057c58e27519")
+	)
+	(fp_line
+		(start -6.223 -1.73736)
+		(end -6.223 1.73736)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5936b96a-3480-440b-8676-ff2fa2c67e28")
+	)
+	(fp_line
+		(start -6.223 3.34264)
+		(end -6.223 4.3815)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c79ec189-52cf-4c84-b6d8-0a54b7bdeaf6")
+	)
+	(fp_line
+		(start -6.223 4.3815)
+		(end -2.03475 4.3815)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2aaa449b-5522-4b0a-8102-bcb39a2de461")
+	)
+	(fp_line
+		(start -2.03475 -4.3815)
+		(end -6.223 -4.3815)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "51156043-57d5-4ead-be41-f14b9fd151cf")
+	)
+	(fp_line
+		(start -6.6548 -5.1308)
+		(end -6.35 -5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ceca6d0b-3010-441e-a881-016f49f006c6")
+	)
+	(fp_line
+		(start -6.6548 5.1308)
+		(end -6.6548 -5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6d1687fd-5fe5-44ac-aa92-8d4119f1a45a")
+	)
+	(fp_line
+		(start -6.6548 5.1308)
+		(end -6.35 5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "698a6207-f2b4-44d5-bec1-9fe359071c7d")
+	)
+	(fp_line
+		(start -6.35 -5.1308)
+		(end -6.35 -4.5085)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1ff680d7-9a88-4bfc-bef6-89bc21b0fe52")
+	)
+	(fp_line
+		(start -6.35 -4.5085)
+		(end 6.35 -4.5085)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fbc21082-b4af-4dbd-9eef-c0465fa0a02d")
+	)
+	(fp_line
+		(start -6.35 4.5085)
+		(end -6.35 5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c920c3f-1fce-41be-b7bc-183289f96104")
+	)
+	(fp_line
+		(start 6.35 -4.5085)
+		(end 6.35 -5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "141c27cd-9bab-4148-a9c1-ee41e4faa790")
+	)
+	(fp_line
+		(start 6.35 4.5085)
+		(end -6.35 4.5085)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3da9fa23-efd4-46eb-b9aa-af49e6f3feea")
+	)
+	(fp_line
+		(start 6.35 5.1308)
+		(end 6.35 4.5085)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "175be788-c50b-4773-8196-8aa0a49eecb2")
+	)
+	(fp_line
+		(start 6.6548 -5.1308)
+		(end 6.35 -5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f19c2f60-b209-490b-8084-ca10afa7d8a9")
+	)
+	(fp_line
+		(start 6.6548 -5.1308)
+		(end 6.6548 5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "67b0ab84-1362-46fb-8ddf-3ccb3cdff07e")
+	)
+	(fp_line
+		(start 6.6548 5.1308)
+		(end 6.35 5.1308)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1eab131b-8be9-4e9c-b2d5-f30592168dda")
+	)
+	(fp_line
+		(start -6.096 -4.2545)
+		(end -6.096 4.2545)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c25d4bb0-0c1a-4052-b4bf-8898fbd5d00b")
+	)
+	(fp_line
+		(start -6.096 4.2545)
+		(end 6.096 4.2545)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8fffcb4f-59df-46f2-9758-8b62b922befa")
+	)
+	(fp_line
+		(start 6.096 -4.2545)
+		(end -6.096 -4.2545)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b76dc3f3-54bb-40a0-b5c2-683e59f9e67a")
+	)
+	(fp_line
+		(start 6.096 4.2545)
+		(end 6.096 -4.2545)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b913b5eb-1eda-46e7-8ed7-62f8a4e445f4")
+	)
+	(fp_arc
+		(start 0.3048 -4.2545)
+		(mid 0 -3.9497)
+		(end -0.3048 -4.2545)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4c21f3ed-103f-4601-ba8c-626b61f5c750")
+	)
+	(fp_circle
+		(center -3.3528 -2.54)
+		(end -3.3528 -2.54)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "101181ac-bedb-4562-8784-805765dd0369")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ccadd2e5-88f7-4f84-8a2f-058b9a5e6db2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.8768 -2.54)
+		(size 3.048 0.9398)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "52ce758d-b4f5-4e07-8aa1-c5e9060fa38d")
+	)
+	(pad "2" smd rect
+		(at -4.8768 2.54)
+		(size 3.048 0.9398)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "828105da-fbc9-4cbe-96dd-fba267c5b861")
+	)
+	(pad "3" smd rect
+		(at 2.1843 0)
+		(size 7.823 8.509)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "2d5ae888-9daa-4080-a14c-4e9ea4b5b31d")
+	)
+	(model "C:/Users/professor-fungus/Desktop/fjscaler/HTOL_Motherboard/kicad-library/step/RES_TKH45_OHM.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

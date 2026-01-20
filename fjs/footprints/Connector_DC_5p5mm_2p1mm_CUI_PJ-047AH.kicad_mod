@@ -1,0 +1,354 @@
+(footprint "Connector_DC_5p5mm_2p1mm_CUI_PJ-047AH"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "J45"
+		(at -7.493 0 -90)
+		(layer "F.SilkS")
+		(uuid "64d2b67f-bcc3-48bd-9bb1-a7e3e49689aa")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.2032)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "DC Input Jack"
+		(at 2.86754 5.5117 180)
+		(layer "F.Fab")
+		(uuid "0cbf1c33-e9e4-4d1f-9700-901d2b50da05")
+		(effects
+			(font
+				(size 1.000378 1.000378)
+				(thickness 0.015)
+			)
+		)
+	)
+	(property "Footprint" "Connector_DC_5p5mm_2p1mm_CUI_PJ-047AH"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a98172c0-631d-4e85-b08b-072b18308b7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.digikey.com/en/products/detail/cui-devices/PJ-047AH/1644577"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b0e05c3c-62d0-49e1-bcc7-344b2eda55e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95771ccc-8fc4-43e4-982a-0e75500101d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "STANDARD" "Manufacturer Recommendations"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b13cc6e-f2b2-4b8a-a001-0bf8d9b398c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTREV" "1.03"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e474dafc-8090-44c7-aefa-bfb78253a739")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "CUI"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84db3251-e8a4-42c0-b316-c4351c18bd84")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.75 -1.905)
+		(end -5.75 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98bedf19-d00a-4c36-bba3-292726293447")
+	)
+	(fp_line
+		(start -2.5 -3.5)
+		(end 0.635 -3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cb3cd95e-130d-43d4-a153-625e3d44ecce")
+	)
+	(fp_line
+		(start 0.635 3.5)
+		(end -2.5 3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bef21f1b-acc1-4b1c-b447-e7f598098bd5")
+	)
+	(fp_line
+		(start 5.08 3.5)
+		(end 5.75 3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "050190c0-e5f7-4b87-b8d8-0d804c456e68")
+	)
+	(fp_line
+		(start 5.75 -3.5)
+		(end 5.08 -3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "42675fd1-900e-44d5-80e1-ad96cdece071")
+	)
+	(fp_line
+		(start 5.75 3.5)
+		(end 5.75 -3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f9ffae93-3222-485d-90cd-8e9e0321b2b5")
+	)
+	(fp_circle
+		(center -7.25 -2.27)
+		(end -7.15 -2.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "8350e0c0-292c-49c0-93c7-26ec103541b6")
+	)
+	(fp_line
+		(start -6.3 -4.6)
+		(end -6.3 4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8d36bbce-3212-444b-9cb9-d78938393767")
+	)
+	(fp_line
+		(start 4.4 -4.6)
+		(end -6.3 -4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3a58bf06-9f9b-482b-8fd0-e18c6fc66be3")
+	)
+	(fp_line
+		(start 4.4 -3.75)
+		(end 4.4 -4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c9d929df-1cea-49f0-828e-6df44e867a58")
+	)
+	(fp_line
+		(start 4.4 4.6)
+		(end -6.3 4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e7b39f83-8676-412e-a415-86ab0ab3a3af")
+	)
+	(fp_line
+		(start 4.4 4.6)
+		(end 4.4 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c61c852e-a097-4fbd-b036-a4e89e3c9e0f")
+	)
+	(fp_line
+		(start 6 -3.75)
+		(end 4.4 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dafc039b-9d87-42dc-922b-c03fd1aaf8e4")
+	)
+	(fp_line
+		(start 6 3.75)
+		(end 4.4 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "84bdb89a-ca9e-40c7-aaeb-b5ad9a475eae")
+	)
+	(fp_line
+		(start 6 3.75)
+		(end 6 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "88191f42-41af-4b4f-94cd-756d87f6dec6")
+	)
+	(fp_line
+		(start -5.75 -3.5)
+		(end 5.75 -3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f67fa314-b3b6-4124-b4cd-c8701c3aeaa3")
+	)
+	(fp_line
+		(start -5.75 3.5)
+		(end -5.75 -3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "abfa5cc3-78ec-494f-b1dc-65dcb4a36c26")
+	)
+	(fp_line
+		(start 5.75 -3.5)
+		(end 5.75 3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ba149780-29a1-4915-abfd-531bd30c99c8")
+	)
+	(fp_line
+		(start 5.75 3.5)
+		(end -5.75 3.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5bd934fb-7041-4e32-bb6b-b3e647cbffdf")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.75 0)
+		(size 2.4 2.4)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "366d9794-74f3-4c6f-88b8-2fdbf245f25e")
+	)
+	(pad "1" thru_hole oval
+		(at -4.572 -3.302)
+		(size 3.81 2.032)
+		(drill oval 1.9812 0.9906)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c12aebbb-5bc7-45c5-842f-95cdf9a1c337")
+	)
+	(pad "2" thru_hole oval
+		(at -2.3495 0)
+		(size 2.032 3.81)
+		(drill oval 0.9906 1.9812)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1ba2cf22-54e4-41d3-a9d7-64ce89306ca5")
+	)
+	(pad "3" thru_hole oval
+		(at -4.572 3.302)
+		(size 3.81 2.032)
+		(drill oval 1.9812 0.9906)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4a1e6f2e-7d75-4551-8976-71f94f678344")
+	)
+	(pad "5" thru_hole oval
+		(at 2.8448 3.7084)
+		(size 3.81 2.032)
+		(drill oval 2.3114 0.7874)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "14b719e9-470a-45e9-be0c-480320077606")
+	)
+	(pad "6" thru_hole oval
+		(at 2.8448 -3.7084)
+		(size 3.81 2.032)
+		(drill oval 2.3876 0.7874)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8660e21f-5b05-4a1c-8180-fd3cc176baac")
+	)
+	(model "${KICAD_USER_LIB_DIR}/3-3DModels/Conn_DC_5p5mm_2p1mm_CUI_PJ-047AH.stp"
+		(offset
+			(xyz 5.842 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+)

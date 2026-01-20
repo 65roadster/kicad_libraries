@@ -1,0 +1,110 @@
+(footprint "Mount-Hole-#6-NoPad"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "MTH1"
+		(at 0 0.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0bd0397a-7ff0-4d2b-aa2c-70d77883f852")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Mount Hole"
+		(at -2.159 -4.064 0)
+		(layer "F.Fab")
+		(uuid "33c7be68-401d-4dd3-92a1-a3e16ae05ca1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Mount-Hole-#6-NoPad"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1384147-e107-4d6f-b756-28ff47d28063")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e49a995-4467-46b6-ac4b-e67ce10325ab")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4781daa3-3e30-446b-b427-aaa6e8b911de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 1.2 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "bb120dab-33de-4c12-a509-3b5035d7f44c")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.558267 0)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "2ba6683f-1984-452a-9285-fbe54fb1936f")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3.6576 3.6576)
+		(drill 3.6576)
+		(layers "F&B.Cu" "*.Mask")
+		(zone_connect 2)
+		(uuid "d14170c4-b8b1-42bd-b88b-1d48ba258c07")
+	)
+	(model "C:/Users/ray/OneDrive/Projects/kicad/3-3DModels/Screw-6-32-0p125.stp"
+		(offset
+			(xyz 0 0 -3.25)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

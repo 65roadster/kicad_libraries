@@ -1,0 +1,255 @@
+(footprint "Terminal_Block_TE_2834097-1"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "J57"
+		(at -3.81 -6.731 0)
+		(layer "F.SilkS")
+		(uuid "3c4b4d16-07c6-472b-b143-03532aa89f70")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Screw_Terminal_01x02"
+		(at 0 10.16 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e05f1db-9384-4a68-b11b-9a45facbd6e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "FJS:Terminal_Block_PHOENIX_1935161"
+		(at 0 7.1374 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc6df2dc-3338-4fb7-a723-ddb044ff9f87")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "069cdeda-6b60-4270-9906-1b1c4e80007c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -0.2286 9.3472 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3a150c1-18c3-4965-a35b-a72a0ea9d16e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.715 -5.7023)
+		(end 5.461 -5.7023)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4fab676b-01e9-4132-8b60-d6ffc794c9fc")
+	)
+	(fp_line
+		(start -5.715 5.7023)
+		(end -5.715 -5.7023)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "346ba19b-2f86-4d33-9aa4-850211ffb22d")
+	)
+	(fp_line
+		(start -5.715 5.7023)
+		(end 5.461 5.7023)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f44efece-41b8-4c0c-9432-1ef0443a958a")
+	)
+	(fp_line
+		(start 5.461 5.7023)
+		(end 5.461 -5.7023)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f3c81b6-216b-45b4-9543-6971b9484a16")
+	)
+	(fp_circle
+		(center -6.223 -6.096)
+		(end -6.123 -6.096)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "a500ca2f-e8e6-4d7f-a4b0-95dcc4606212")
+	)
+	(fp_line
+		(start -5.842 -5.8547)
+		(end -5.839 5.8547)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "98fd532c-c3ad-411b-89d5-a07f6f0782b1")
+	)
+	(fp_line
+		(start -5.839 5.8547)
+		(end 5.588 5.8547)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8fe15b12-5868-493d-889a-f83e0a4aae6d")
+	)
+	(fp_line
+		(start 5.588 -5.8547)
+		(end -5.842 -5.8547)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "678664fb-72f5-46fa-95fb-93c5fa736bff")
+	)
+	(fp_line
+		(start 5.588 5.8547)
+		(end 5.588 -5.8547)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9b794105-c125-4414-97d4-b1ea1416c75e")
+	)
+	(fp_line
+		(start -5.715 4.8006)
+		(end -5.715 -4.8006)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "47bb1a2a-5f01-487f-9d64-d14eadd85989")
+	)
+	(fp_line
+		(start -5.334 -5.7023)
+		(end 5.334 -5.7023)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1af9ab36-6813-4ca1-b376-7a462886f856")
+	)
+	(fp_line
+		(start -5.334 5.7023)
+		(end 5.334 5.7023)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4e0127be-9e80-4ef4-ae24-2654974fc437")
+	)
+	(fp_line
+		(start 5.461 4.8006)
+		(end 5.461 -4.8006)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "162d84a5-c9f9-4777-84a1-781b5d53ae27")
+	)
+	(fp_circle
+		(center -6.223 -6.096)
+		(end -6.123 -6.096)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "b810b17b-2af8-4aa2-afb4-17c5c0449f8e")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5019 -2.5019)
+		(size 1.905 1.905)
+		(drill 1.27)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "e66ab71b-ef8d-4f4c-98dc-d23c50308cb4")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5019 2.5019)
+		(size 1.905 1.905)
+		(drill 1.27)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "b4944ab4-02a8-4707-90dd-2c3abf1f41fe")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5019 -2.5019)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "f9a47659-df7c-40a2-8aa4-bd5913ae2d1e")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5019 2.5019)
+		(size 1.95 1.95)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "bf475e40-cb9d-4dea-8cb8-06a2446a37f0")
+	)
+	(model "${FJS_LIB}/step/Conn_Screw-Terminal_TE_2834097-1.step"
+		(offset
+			(xyz -0.127 -0.635 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
+)

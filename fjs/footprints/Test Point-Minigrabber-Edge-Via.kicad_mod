@@ -1,0 +1,106 @@
+(footprint "Test Point-Minigrabber-Edge-Via"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "J19"
+		(at 0.254 -5.715 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c85331b4-37bc-4744-8b06-54eb7eb5e3d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Edge"
+		(at 0 -3.81 0)
+		(layer "F.Fab")
+		(uuid "2da4e613-1d42-4349-b880-1d3b02d241f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Test Point-Minigrabber-Edge-Via"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61a3173d-733b-42ce-9f65-eecee12f29a2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3750cbac-b2e0-4dd5-b868-c58702de1f82")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e75a2fc-1939-483f-a2cc-91a5276cf078")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 0)
+		(end 1.27 1.27)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "f63a4ae0-7c48-413e-baad-d6655ebb8597")
+	)
+	(fp_line
+		(start -1.905 1.905)
+		(end 1.905 1.905)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "50894329-6730-4388-a59c-2b32dadbec3b")
+	)
+	(fp_text user "Board Edge"
+		(at 6.35 1.905 0)
+		(layer "F.Fab")
+		(uuid "f5ea16fe-4f80-44a9-98a0-d55103cb456e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3.302 3.302)
+		(drill 2.032)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f53a82fd-db59-4021-ae70-c0bf1d8daa63")
+	)
+)

@@ -1,0 +1,215 @@
+(footprint "Mech_Standoff_4-40x1_Inch_hex"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 6.35 0)
+		(layer "F.SilkS")
+		(uuid "a8366b63-e3cc-4eb8-b7ee-4de485bc3638")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Mech_Standoff_4-40x1_Inch_hex"
+		(at 0 -6.35 0)
+		(layer "F.Fab")
+		(uuid "3defecf9-18be-43d6-be7f-865bc60d8004")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "673e0ce5-3ede-41d3-a1a6-abe4bc1c9c04")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27221da5-0d22-4186-9e26-ea14b557d77e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a452ee0-e289-4101-8336-4edabc90c868")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.81 0)
+		(end -1.905 -3.175)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a433e91-8dca-4912-8b70-e2606dae178f")
+	)
+	(fp_line
+		(start -1.905 3.175)
+		(end -3.81 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6015b2e0-89f3-4aca-b207-226fe13c8735")
+	)
+	(fp_line
+		(start -1.905 3.175)
+		(end 1.905 3.175)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6d510873-ad51-40f6-b3e8-bebcea3ee74e")
+	)
+	(fp_line
+		(start 1.905 -3.175)
+		(end -1.905 -3.175)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8ddf6a81-a35a-4fdd-9d51-0ec4d740f653")
+	)
+	(fp_line
+		(start 1.905 -3.175)
+		(end 3.81 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6264153-5e82-4a15-8140-95f26de0ad02")
+	)
+	(fp_line
+		(start 3.81 0)
+		(end 1.905 3.175)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1f7ae646-5493-4efa-92e2-2fcd92aa43dc")
+	)
+	(fp_line
+		(start -4.064 0)
+		(end -2.032 -3.429)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "51929762-2c75-4e97-b9e5-57215c083a61")
+	)
+	(fp_line
+		(start -2.032 -3.429)
+		(end 2.032 -3.429)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bc333de6-5559-46e4-9911-ad1e16358bb0")
+	)
+	(fp_line
+		(start -2.032 3.429)
+		(end -4.064 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "23b8ffb8-2923-4a5e-9953-7ca6b6d155da")
+	)
+	(fp_line
+		(start 2.032 -3.429)
+		(end 4.064 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0329956c-9416-4b88-a510-7f4a94f1ef58")
+	)
+	(fp_line
+		(start 2.032 3.429)
+		(end -2.032 3.429)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1b697da4-0396-48be-a74e-2cb0f14dd58f")
+	)
+	(fp_line
+		(start 4.064 0)
+		(end 2.032 3.429)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "562e26b1-6284-4e74-9126-6027855c3ba2")
+	)
+	(fp_text user "#4 Screw Hole"
+		(at 11.43 0 0)
+		(layer "F.Fab")
+		(uuid "b29e3198-e1ea-4df6-859b-fca802fca51a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 4.445 4.445)
+		(drill 3.2004)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c08de706-b962-4381-a261-9b2bc3847371")
+	)
+	(model "${KICAD_USER_LIB_DIR}/3-3DModels/Mech_Standoff_4-40x1_Inch_hex.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

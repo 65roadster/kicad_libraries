@@ -1,0 +1,106 @@
+(footprint "Tie_Hand-Cuttable_30x80mil"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Net tie, 2 pin, 0.5mm square SMD pads")
+	(tags "net tie")
+	(property "Reference" "R28"
+		(at 0 -1.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1bcdd4e5-d57b-4e40-81f1-ba20d84d9bfe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "0"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a8a7d2e-8299-4a3e-9cc6-cc6ddaa44f9b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16dd9eb5-655b-4cca-a5bd-3a8aef37df53")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8b3f110-f208-4dbe-b1af-2c014b30e616")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Resistor, US symbol"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64fdb56b-f2dc-4495-8b1a-6082bb28c093")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files allow_missing_courtyard)
+	(net_tie_pad_groups "1, 2")
+	(fp_poly
+		(pts
+			(xy -0.5 -0.377) (xy 0.5 -0.377) (xy 0.5 0.377) (xy -0.5 0.377)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Cu")
+		(uuid "b74c7da5-4185-4017-b660-c3056f2efb29")
+	)
+	(fp_poly
+		(pts
+			(xy -0.5 -0.381) (xy 0.5 -0.381) (xy 0.5 0.373) (xy -0.5 0.373)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.Mask")
+		(uuid "061c6ea2-ce33-49d8-8a9d-a0e4900fa691")
+	)
+	(pad "1" smd circle
+		(at -0.508 0)
+		(size 0.762 0.762)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ae1dcd9b-05f0-48f3-9dfd-30e4a6d079a0")
+	)
+	(pad "2" smd circle
+		(at 0.508 0)
+		(size 0.762 0.762)
+		(layers "F.Cu" "F.Mask")
+		(uuid "31fd91a8-074c-4f08-a79e-da30161bfd86")
+	)
+)
